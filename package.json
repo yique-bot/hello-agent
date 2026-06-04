@@ -1,0 +1,13 @@
+{
+  "name": "hello-agent",
+  "version": "1.0.0",
+  "description": "A beginner-friendly Node.js starter project",
+  "main": "hello.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node hello.js",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
+
